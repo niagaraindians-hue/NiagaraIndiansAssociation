@@ -101,15 +101,15 @@ export const events: EventItem[] = [
   // ============================================================
   {
     id: "nia-new-year-celebration-2027",
-    title: "Niagara's Most Elegant New Year Celebration",
+    title: "New Year Gala 2027",
     date: "2027-01-02",
-    dateLabel: "January 2, 2027",
-    time: "Time to be announced",
-    location: "Niagara Region",
-    address: "Venue to be announced",
+    dateLabel: "Saturday, January 2, 2027",
+    time: "6:00 PM - 10:00 PM",
+    location: "Delphi Banquet Facilities",
+    address: "441 Portage Rd, Niagara Falls, ON L2E 6A7",
     description:
-      "Step into the New Year in grand style at an evening to remember, presented by the Niagara Indian Association. Venue and ticket details coming soon.",
-    image: "/images/events/NewYearNight.jpeg",
+      "Join the Niagara Indian Association for a New Year Gala 2027 elite evening featuring delicious food, music, dance, entertainment, culture and community celebration. The evening welcomes members, families, friends and community leaders.",
+    image: "/images/events/NewYearEvent.jpeg",
     status: "upcoming",
     featured: true,
   },
@@ -131,7 +131,7 @@ export const events: EventItem[] = [
 
     image: "/images/events/WhatsApp Image 2026-09-02 at 3.19.39 PM.jpeg",
 
-    status: "upcoming",
+    status: "past",
 
     featured: false,
 

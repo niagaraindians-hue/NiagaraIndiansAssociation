@@ -161,13 +161,15 @@ export default function Hero() {
               <ArrowRight size={15} className="relative transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
 
-            <Link
-              href="/events"
+            <a
+              href="https://directory.niagaraindians.com"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-xl border border-[#0b294b]/30 bg-white/90 px-5 py-3 text-xs font-bold text-[#0b294b] shadow-sm backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:border-orange-500/40 hover:bg-white hover:shadow-lg sm:px-6 sm:py-3.5 sm:text-sm"
             >
-              Explore Events
+              Explore Directory
               <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
+            </a>
           </motion.div>
 
           {/* Trust / stats glass panel */}
